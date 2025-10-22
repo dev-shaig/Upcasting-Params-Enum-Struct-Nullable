@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Upcasting,Params,Enum,Struct,Nullable", "Upcasting,Params,Enum,Struct,Nullable\Upcasting,Params,Enum,Struct,Nullable.csproj", "{54D602CA-0BB4-4894-A389-204F134D9B46}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{54D602CA-0BB4-4894-A389-204F134D9B46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{54D602CA-0BB4-4894-A389-204F134D9B46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{54D602CA-0BB4-4894-A389-204F134D9B46}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{54D602CA-0BB4-4894-A389-204F134D9B46}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6A8F29D3-0ED1-423E-A5D8-4241CAA47B11}
+	EndGlobalSection
+EndGlobal

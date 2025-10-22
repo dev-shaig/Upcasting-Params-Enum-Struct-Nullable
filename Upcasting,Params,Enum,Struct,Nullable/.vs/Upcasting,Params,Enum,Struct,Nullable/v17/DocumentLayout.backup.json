@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|c:\\users\\user\\desktop\\c#\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|solutionrelative:upcasting,params,enum,struct,nullable\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|c:\\users\\user\\desktop\\c#\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\leaf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|solutionrelative:upcasting,params,enum,struct,nullable\\leaf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|c:\\users\\user\\desktop\\c#\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|solutionrelative:upcasting,params,enum,struct,nullable\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|c:\\users\\user\\desktop\\c#\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\root.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|solutionrelative:upcasting,params,enum,struct,nullable\\root.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|c:\\users\\user\\desktop\\c#\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\dragon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|solutionrelative:upcasting,params,enum,struct,nullable\\dragon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|c:\\users\\user\\desktop\\c#\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\babydragon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|solutionrelative:upcasting,params,enum,struct,nullable\\babydragon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|c:\\users\\user\\desktop\\c#\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\babygiraffe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|solutionrelative:upcasting,params,enum,struct,nullable\\babygiraffe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|c:\\users\\user\\desktop\\c#\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|solutionrelative:upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|c:\\users\\user\\desktop\\c#\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\giraffe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|solutionrelative:upcasting,params,enum,struct,nullable\\giraffe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|c:\\users\\user\\desktop\\c#\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\upcasting,params,enum,struct,nullable\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54D602CA-0BB4-4894-A389-204F134D9B46}|Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj|solutionrelative:upcasting,params,enum,struct,nullable\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Leaf.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Leaf.cs",
+              "RelativeDocumentMoniker": "Upcasting,Params,Enum,Struct,Nullable\\Leaf.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Leaf.cs*",
+              "RelativeToolTip": "Upcasting,Params,Enum,Struct,Nullable\\Leaf.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T14:27:17.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Log.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Log.cs",
+              "RelativeDocumentMoniker": "Upcasting,Params,Enum,Struct,Nullable\\Log.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Log.cs*",
+              "RelativeToolTip": "Upcasting,Params,Enum,Struct,Nullable\\Log.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T14:25:47.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Root.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Root.cs",
+              "RelativeDocumentMoniker": "Upcasting,Params,Enum,Struct,Nullable\\Root.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Root.cs*",
+              "RelativeToolTip": "Upcasting,Params,Enum,Struct,Nullable\\Root.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T14:24:23.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BabyDragon.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\BabyDragon.cs",
+              "RelativeDocumentMoniker": "Upcasting,Params,Enum,Struct,Nullable\\BabyDragon.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\BabyDragon.cs",
+              "RelativeToolTip": "Upcasting,Params,Enum,Struct,Nullable\\BabyDragon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T14:21:53.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dragon.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Dragon.cs",
+              "RelativeDocumentMoniker": "Upcasting,Params,Enum,Struct,Nullable\\Dragon.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Dragon.cs",
+              "RelativeToolTip": "Upcasting,Params,Enum,Struct,Nullable\\Dragon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T14:20:28.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Upcasting,Params,Enum,Struct,Nullable",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj",
+              "RelativeDocumentMoniker": "Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj",
+              "RelativeToolTip": "Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-22T14:19:56.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BabyGiraffe.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\BabyGiraffe.cs",
+              "RelativeDocumentMoniker": "Upcasting,Params,Enum,Struct,Nullable\\BabyGiraffe.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\BabyGiraffe.cs",
+              "RelativeToolTip": "Upcasting,Params,Enum,Struct,Nullable\\BabyGiraffe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T14:12:26.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Giraffe.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Giraffe.cs",
+              "RelativeDocumentMoniker": "Upcasting,Params,Enum,Struct,Nullable\\Giraffe.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Giraffe.cs",
+              "RelativeToolTip": "Upcasting,Params,Enum,Struct,Nullable\\Giraffe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T14:11:35.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Animal.cs",
+              "RelativeDocumentMoniker": "Upcasting,Params,Enum,Struct,Nullable\\Animal.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Animal.cs",
+              "RelativeToolTip": "Upcasting,Params,Enum,Struct,Nullable\\Animal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T14:10:26.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Program.cs",
+              "RelativeDocumentMoniker": "Upcasting,Params,Enum,Struct,Nullable\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Upcasting,Params,Enum,Struct,Nullable\\Program.cs*",
+              "RelativeToolTip": "Upcasting,Params,Enum,Struct,Nullable\\Program.cs*",
+              "ViewState": "AgIAACkAAAAAAAAAAAAqwEcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:36:30.588Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
